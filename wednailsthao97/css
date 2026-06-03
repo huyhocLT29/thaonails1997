@@ -1,0 +1,17 @@
+body {
+  background-color: #000000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 10px; /* Tạo một chút khoảng cách an toàn với viền màn hình điện thoại */
+}
+
+img {
+  max-width: 100%; /* Giúp ảnh không bao giờ to quá màn hình */
+  height: auto; /* Giữ nguyên tỷ lệ gốc của ảnh, KHÔNG BỊ BIẾN DẠNG */
+  max-height: 95vh; /* Giới hạn chiều cao tối đa bằng 95% màn hình để không bị tràn xuống dưới */
+  object-fit: contain; /* Đảm bảo toàn bộ bức ảnh luôn nằm trọn vẹn trong khung hình */
+  display: block;
+}
